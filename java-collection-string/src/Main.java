@@ -132,7 +132,7 @@ public class Main {
         String str5 = "hello";
         System.out.println(doiXung(str5));
     }
-
+    
     public static boolean doiXung(String str) {
         int trai = 0;
         int phai = str.length() - 1;
